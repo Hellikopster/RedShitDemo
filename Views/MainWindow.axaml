@@ -1,0 +1,11 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Practice2.ViewModels"
+        x:Class="Practice2.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"  
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Product Manager"
+        Width="1000" Height="700">
+    
+    <ContentControl Content="{Binding ContentViewModel}"/>
+</Window>
